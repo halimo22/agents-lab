@@ -20,4 +20,5 @@ jupyter notebook agents_rag_lab.ipynb
 - `agents_rag_lab.ipynb`: the lab, in two parts
   - **Agents:** the LLM on its own, reasoning vs. no reasoning, state, short- and long-term memory, context management, a summarization node, tools, and the agent harness
   - **RAG:** why RAG is needed, embeddings and distance metrics, RAG over a docs site, and RAG as an agent tool
+  - **Practice:** build an MkDocs guide agent with a RAG tool and a `get_time` tool (last section)
 - `handbook/`: a small MkDocs site for a fictional company. It's the knowledge base the RAG part searches.
